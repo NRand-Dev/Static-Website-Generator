@@ -4,10 +4,16 @@
 
 """Static Site Generator - Convert Markdown files & Images to HTML."""
 
+from textnode import TextNode, TextType
+
+
 def main():
     """Entry point for the script."""
     # Application logic goes here
     print('hello world')
+    node = TextNode('Howdy ho neghbor', TextType.LINK, "www.nathanr.com")
+    print(node.__repr__)
+
 
 if __name__ == '__main__':
     main()
