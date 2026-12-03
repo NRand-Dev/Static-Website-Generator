@@ -13,12 +13,12 @@ class TextType(Enum):
 class TextNode:
     """Default Node for data before being converted to HTML Node."""
 
-    def __init__(self, text, text_type, url) -> None:
+    def __init__(self, text: str, text_type: TextType, url: None | str = None) -> None:
         # Text - Content of Node
-        self.text : str = text
+        self.text = text
         # Text_Type - The type of text in this node. Match to enum.
-        self.text_type : TextType = text_type
-        self.url : None | str = url
+        self.text_type = text_type
+        self.url = url
 
     def __eq__(self, other: object, /) -> bool:
         if not isinstance(other, TextNode):
@@ -30,4 +30,4 @@ class TextNode:
         )
 
     def __repr__(self) -> str:
-        return f"TextNode( {self.text}, {self.text_type.value}, {self.url})"
+        return f"TextNode({self.text}, {self.text_type.value}, {self.url})"

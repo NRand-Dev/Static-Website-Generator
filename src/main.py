@@ -10,9 +10,9 @@ from textnode import TextNode, TextType
 def main():
     """Entry point for the script."""
     # Application logic goes here
-    print('hello world')
+    #print('hello world')
     node = TextNode('Howdy ho neghbor', TextType.LINK, "www.nathanr.com")
-    print(node.__repr__)
+    print(node)
 
 
 if __name__ == '__main__':
