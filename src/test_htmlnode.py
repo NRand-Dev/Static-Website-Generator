@@ -24,3 +24,7 @@ class TestHTMLNode(unittest.TestCase):
         node = HTMLNode('Tag', 'Value', None, {'class': 'Barbarian'})
         ## Extra space is needed before properties print because props_to_html() adds a space to the beginning of each property.
         self.assertEqual(node.__repr__(), 'HTMLNode(Tag, Value, None,  class=Barbarian)')
+
+
+if __name__ == '__main__':
+    unittest.main()
