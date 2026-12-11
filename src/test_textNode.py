@@ -1,5 +1,5 @@
 import unittest
-from textnode import TextNode, TextType
+from textNode import TextNode, TextType
 
 class TestTextNode(unittest.TestCase):
 
@@ -29,7 +29,6 @@ class TestTextNode(unittest.TestCase):
 
     def test_repr(self): # Test representation of node
         node = TextNode('This is a text node', TextType.TEXT, 'https://boot.dev')
-        print(repr(node))
         self.assertEqual('TextNode(This is a text node, text, https://boot.dev)', repr(node))
 
 
