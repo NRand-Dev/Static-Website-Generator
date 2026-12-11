@@ -33,7 +33,7 @@ class TestParentNode(unittest.TestCase):
         parent = ParentNode('h1', [], {'prop1': 'URL'})
         self.assertEqual(
             parent.to_html(),
-            '<h1></h1>'
+            '<h1 prop1=URL></h1>'
         )
 
     def test_parent_with_no_tag(self):

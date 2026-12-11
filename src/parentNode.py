@@ -13,7 +13,7 @@ class ParentNode(HTMLNode):
         if self.children is None:
             raise ValueError('ERROR: ParentNode was not given any children')
 
-        msg = f'<{self.tag}>'
+        msg = f'<{self.tag}{self.props_to_html()}>'
         msg_end = f'</{self.tag}>'
         for child in self.children:
             msg = msg + child.to_html()
